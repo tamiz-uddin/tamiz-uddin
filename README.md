@@ -1,160 +1,206 @@
-<!-- ==================== HERO ==================== -->
+<!-- ================================================================= -->
+<!--                    TAMIZ UDDIN | GITHUB PROFILE                   -->
+<!-- ================================================================= -->
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF3670,100:7B2FF7&height=200&section=header&text=Tamiz%20Uddin&fontSize=58&fontColor=ffffff&fontAlignY=34&desc=Full%20Stack%20Software%20Engineer&descSize=18&descAlignY=54" width="100%" alt="Tamiz Uddin" />
+<!-- Header Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF3366,50:7928CA,100:00DFD8&height=220&section=header&text=Tamiz%20Uddin&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Full%20Stack%20Software%20Engineer%20%7C%20Product%20Architect&descSize=19&descAlignY=58" width="100%" alt="Tamiz Uddin Header" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&pause=1000&color=FF3670&center=true&vCenter=true&width=650&lines=Full+Stack+Software+Engineer;TypeScript+%7C+Next.js+%7C+NestJS+%7C+Node.js;Building+products+end-to-end;Talk+is+cheap.+Show+me+the+code.)](https://tamiz.pro)
-
-<br/>
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-tamiz.pro-FF3670?style=for-the-badge&logo=vercel&logoColor=white)](https://tamiz.pro)
-[![GitHub](https://img.shields.io/badge/GitHub-tamiz--uddin-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tamiz-uddin)
-[![Email](https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tamizrabbi@gmail.com)
-![Profile Views](https://komarev.com/ghpvc/?username=tamiz-uddin&style=for-the-badge&color=FF3670&label=PROFILE+VIEWS)
+<!-- Dynamic Typing Headline -->
+<a href="https://tamiz.pro">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&pause=1200&color=FF3366&center=true&vCenter=true&width=650&lines=Full+Stack+Software+Engineer;TypeScript+%E2%80%A2+Next.js+%E2%80%A2+NestJS;AI+%26+Deep+Learning+Explorer;Crafting+Fluid+%26+Scalable+Products;Talk+is+cheap.+Show+me+the+code." alt="Typing SVG" />
+</a>
 
 <br/>
 
-### [ &nbsp;[About](#-about-me)&nbsp; • &nbsp;[Stack](#%EF%B8%8F-tech-stack)&nbsp; • &nbsp;[Stats](#-github-stats)&nbsp; • &nbsp;[Contact](#-lets-work-together)&nbsp; ]
+<!-- Quick Action Badges -->
+<p align="center">
+  <a href="https://tamiz.pro"><img src="https://img.shields.io/badge/Portfolio-tamiz.pro-FF3366?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://github.com/tamiz-uddin"><img src="https://img.shields.io/badge/GitHub-tamiz--uddin-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="mailto:tamizrabbi@gmail.com"><img src="https://img.shields.io/badge/Email-tamizrabbi%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://img.shields.io/badge/Status-Available%20for%20Projects-00DFD8?style=for-the-badge&logo=statuspage&logoColor=black" alt="Status" />
+  <img src="https://komarev.com/ghpvc/?username=tamiz-uddin&style=for-the-badge&color=FF3366&label=PROFILE+VIEWS" alt="Profile Views" />
+</p>
+
+<!-- Quick Navigation Bar -->
+<p align="center">
+  <b><a href="#-about-me">About</a></b> &nbsp;•&nbsp;
+  <b><a href="#-featured-highlights">Featured</a></b> &nbsp;•&nbsp;
+  <b><a href="#%EF%B8%8F-tech-arsenal">Tech Arsenal</a></b> &nbsp;•&nbsp;
+  <b><a href="#-github-metrics--activity">Metrics</a></b> &nbsp;•&nbsp;
+  <b><a href="#-lets-build-something-exceptional">Contact</a></b>
+</p>
 
 </div>
 
 ---
 
-<!-- ==================== ABOUT ==================== -->
-## 👋 About Me
+<!-- ==================== ABOUT ME ==================== -->
+## 👨‍💻 About Me
 
-<img align="right" width="380" src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png" alt="Developer illustration" />
+```yaml
+identity:
+  name: Tamiz Uddin
+  role: Full Stack Software Engineer & Product Architect
+  location: Earth 🌍
+  focus: End-to-end Architecture • Modern Web & Mobile • AI Engineering
+  philosophy: "Talk is cheap. Show me the code."
+```
 
-I'm **Tamiz Uddin**, a full stack software engineer who builds complete products — from the pixel
-work in the browser all the way down to the API, the database and the deploy.
+I am a **Full Stack Software Engineer** specializing in engineering end-to-end digital products with resilient backend architectures and buttery-smooth frontend user experiences.
 
-- 🧩 I work mostly in **TypeScript**, on **Next.js** front-ends and **NestJS / Express** back-ends.
-- ⚡ I care about motion and polish — **GSAP**, **Framer Motion** and **Lenis** show up in most of my UI work.
-- 🔌 Real-time and infrastructure are part of the job: **Socket.IO**, **JWT auth**, **AWS S3**, **Cloudinary**, **Docker**.
-- 🤖 Lately I've been training and serving my own code model in **Python** — see [`code-model`](https://github.com/tamiz-uddin/code-model).
-- 📦 **150+ repositories** shipped since 2022 — dashboards, real-time apps and platforms, mostly private client work.
-- 🌐 More of my work lives at **[tamiz.pro](https://tamiz.pro)**.
-
-> *"Talk is cheap. Show me the code."*
-
-<br clear="right"/>
+- 🚀 **150+ Repositories Shipped:** Over 150 production dashboards, real-time engines, and scalable applications engineered since 2022.
+- ⚡ **Full-Stack TypeScript Mastery:** Architecting full ecosystems using **Next.js** on the frontend and **NestJS / Express** on the backend.
+- 🎨 **Creative Engineering & Motion:** Passionate about micro-interactions and fluidity using **GSAP**, **Framer Motion**, and **Lenis Scroll**.
+- 🔌 **Real-time & Distributed Systems:** Experienced in **WebSockets / Socket.IO**, **Dockerized microservices**, **JWT / NextAuth**, **PostgreSQL / MongoDB**, and **AWS S3 / Cloudinary**.
+- 🤖 **AI & Code Intelligence:** Training and deploying custom code intelligence models with **Python** & **PyTorch** ([`code-model`](https://github.com/tamiz-uddin/code-model)).
+- 🌐 Explore more at **[tamiz.pro](https://tamiz.pro)**.
 
 ---
 
-<!-- ==================== TECH STACK ==================== -->
-## 🛠️ Tech Stack
+<!-- ==================== FEATURED HIGHLIGHTS ==================== -->
+## 🌟 Featured Highlights
 
 <table>
-<tr>
-<td valign="top" width="50%">
-
-### Languages
-<p>
-  <a href="https://www.typescriptlang.org/"><img height="46" src="https://skillicons.dev/icons?i=ts" alt="TypeScript" /></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img height="46" src="https://skillicons.dev/icons?i=js" alt="JavaScript" /></a>
-  <a href="https://www.python.org/"><img height="46" src="https://skillicons.dev/icons?i=python" alt="Python" /></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img height="46" src="https://skillicons.dev/icons?i=html" alt="HTML5" /></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img height="46" src="https://skillicons.dev/icons?i=css" alt="CSS3" /></a>
-  <a href="https://sass-lang.com/"><img height="46" src="https://skillicons.dev/icons?i=sass" alt="SASS" /></a>
-</p>
-
-### Frontend
-<p>
-  <a href="https://nextjs.org/"><img height="46" src="https://skillicons.dev/icons?i=nextjs" alt="Next.js" /></a>
-  <a href="https://react.dev/"><img height="46" src="https://skillicons.dev/icons?i=react" alt="React" /></a>
-  <a href="https://tailwindcss.com/"><img height="46" src="https://skillicons.dev/icons?i=tailwind" alt="Tailwind CSS" /></a>
-  <a href="https://reactnative.dev/"><img height="46" src="https://skillicons.dev/icons?i=androidstudio" alt="React Native" /></a>
-  <a href="https://www.figma.com/"><img height="46" src="https://skillicons.dev/icons?i=figma" alt="Figma" /></a>
-</p>
-
-</td>
-<td valign="top" width="50%">
-
-### Backend
-<p>
-  <a href="https://nodejs.org/"><img height="46" src="https://skillicons.dev/icons?i=nodejs" alt="Node.js" /></a>
-  <a href="https://nestjs.com/"><img height="46" src="https://skillicons.dev/icons?i=nestjs" alt="NestJS" /></a>
-  <a href="https://expressjs.com/"><img height="46" src="https://skillicons.dev/icons?i=express" alt="Express" /></a>
-  <a href="https://socket.io/"><img height="46" src="https://skillicons.dev/icons?i=socketio" alt="Socket.IO" /></a>
-  <a href="https://mongoosejs.com/"><img height="46" src="https://skillicons.dev/icons?i=mongodb" alt="Mongoose" /></a>
-</p>
-
-### Data &amp; Infra
-<p>
-  <a href="https://www.mongodb.com/"><img height="46" src="https://skillicons.dev/icons?i=mongodb" alt="MongoDB" /></a>
-  <a href="https://www.postgresql.org/"><img height="46" src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" /></a>
-  <a href="https://www.docker.com/"><img height="46" src="https://skillicons.dev/icons?i=docker" alt="Docker" /></a>
-  <a href="https://aws.amazon.com/s3/"><img height="46" src="https://skillicons.dev/icons?i=aws" alt="AWS" /></a>
-  <a href="https://vercel.com/"><img height="46" src="https://skillicons.dev/icons?i=vercel" alt="Vercel" /></a>
-</p>
-
-</td>
-</tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🤖 <a href="https://github.com/tamiz-uddin/code-model">code-model</a></h3>
+      <p>Custom deep learning model trained and served in Python for intelligent code generation, completions, and AST-aware reasoning.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+        <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
+        <img src="https://img.shields.io/badge/AI%2FML-00DFD8?style=flat-square&logo=openai&logoColor=black" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>⚡ <a href="https://tamiz.pro">tamiz.pro (Portfolio & Showcase)</a></h3>
+      <p>High-performance personal platform showcasing interactive creative engineering, micro-interactions, smooth kinetic scrolling, and full-stack projects.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Next.js%2014-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+        <img src="https://img.shields.io/badge/GSAP%20%2F%20Framer-FF3366?style=flat-square&logo=framer&logoColor=white" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔌 Real-Time Systems & APIs</h3>
+      <p>Production-grade backend architectures built with NestJS & Express, featuring WebSocket streams, event-driven pipelines, robust JWT authentication, and OpenTelemetry observability.</p>
+      <p>
+        <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" />
+        <img src="https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white" />
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📦 Cloud Infrastructure & DevOps</h3>
+      <p>Containerized deployments, automated CI/CD pipelines, AWS S3 asset pipelines, and multi-tenant database clusters built for zero-downtime reliability.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+        <img src="https://img.shields.io/badge/AWS%20S3-569A31?style=flat-square&logo=amazonwebservices&logoColor=white" />
+        <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
+      </p>
+    </td>
+  </tr>
 </table>
 
-**Also in the toolbox:**
-
-![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=flat-square&logo=mongoose&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
-![Passport](https://img.shields.io/badge/Passport-34E27A?style=flat-square&logo=passport&logoColor=black)
-![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black)
-![Framer Motion](https://img.shields.io/badge/Framer%20Motion-0055FF?style=flat-square&logo=framer&logoColor=white)
-![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=black)
-![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white)
-![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-F5A800?style=flat-square&logo=opentelemetry&logoColor=black)
-![NextAuth](https://img.shields.io/badge/NextAuth-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-
 ---
 
-<!-- ==================== STATS ==================== -->
-## 📊 GitHub Stats
+<!-- ==================== TECH ARSENAL ==================== -->
+## 🛠️ Tech Arsenal
 
 <div align="center">
 
-<img width="80%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=tamiz-uddin&theme=github_dark" alt="Profile summary" />
+| Domain | Technologies & Tools |
+| :--- | :--- |
+| **Languages** | <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=ts,js,python,html,css,sass" /></a> |
+| **Frontend & UI** | <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,redux,figma" /></a> |
+| **Backend & APIs** | <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,socketio" /></a> |
+| **Databases & Cloud** | <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=postgres,mongodb,docker,aws,vercel" /></a> |
+
+</div>
 
 <br/>
 
-<img width="39%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=tamiz-uddin&theme=github_dark" alt="Repositories per language" />
-<img width="39%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=tamiz-uddin&theme=github_dark" alt="Most committed language" />
+<details open>
+<summary><b>🧩 Specialized Frameworks, Libraries & Protocols</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=black" alt="GSAP" />
+  <img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white" alt="Framer Motion" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT" />
+  <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" alt="Swagger" />
+  <img src="https://img.shields.io/badge/OpenTelemetry-F5A800?style=for-the-badge&logo=opentelemetry&logoColor=black" alt="OpenTelemetry" />
+  <img src="https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white" alt="Cloudinary" />
+  <img src="https://img.shields.io/badge/Passport.js-34E27A?style=for-the-badge&logo=passport&logoColor=black" alt="Passport" />
+  <img src="https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white" alt="Mongoose" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+</p>
+
+</details>
+
+---
+
+<!-- ==================== GITHUB METRICS ==================== -->
+## 📊 GitHub Metrics & Activity
+
+<div align="center">
+
+<table border="0">
+  <tr>
+    <td align="center" width="50%">
+      <img src="https://github-readme-stats.vercel.app/api?username=tamiz-uddin&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=FF3366&icon_color=00DFD8&text_color=9BA3AF" width="100%" alt="Tamiz's GitHub Stats" />
+    </td>
+    <td align="center" width="50%">
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tamiz-uddin&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=FF3366&text_color=9BA3AF" width="100%" alt="Top Languages" />
+    </td>
+  </tr>
+</table>
 
 <br/>
 
-<img width="39%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=tamiz-uddin&theme=github_dark" alt="Contribution stats" />
-<img width="39%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=tamiz-uddin&theme=github_dark&utcOffset=6" alt="Productive time" />
+<!-- GitHub Streak Stats -->
+<img width="98%" src="https://streak-stats.demolab.com?user=tamiz-uddin&theme=radical&background=0D1117&border=30363D&stroke=30363D&ring=FF3366&fire=FF3366&currStreakLabel=00DFD8&sideLabels=9BA3AF&dates=9BA3AF&sideNums=FFFFFF&currStreakNum=FFFFFF" alt="GitHub Streak" />
 
 <br/><br/>
 
-<img width="80%" src="https://streak-stats.demolab.com?user=tamiz-uddin&background=0D1117&stroke=30363D&ring=FF3670&fire=FF3670&currStreakLabel=FF3670&sideLabels=9BA3AF&dates=9BA3AF&sideNums=FFFFFF&currStreakNum=FFFFFF&border=30363D" alt="GitHub streak" />
-
-<br/><br/>
-
-**Contribution graph**
-
-<img width="80%" src="https://ghchart.rshah.org/FF3670/tamiz-uddin" alt="Contribution chart" />
+<!-- Contribution Chart -->
+<p><b>⚡ Contribution Activity</b></p>
+<img width="98%" src="https://ghchart.rshah.org/FF3366/tamiz-uddin" alt="Contribution Graph" />
 
 </div>
 
 ---
 
-<!-- ==================== CONTACT ==================== -->
-## 📫 Let's Work Together
+<!-- ==================== LET'S WORK TOGETHER ==================== -->
+## 🤝 Let's Build Something Exceptional
 
 <div align="center">
 
-**Open to freelance projects, contract work and collaboration.**
+<p align="center">
+  <b>I'm always excited to collaborate on groundbreaking products, high-scale architecture, and freelance ventures.</b>
+</p>
+
+<p align="center">
+  <a href="https://tamiz.pro">
+    <img src="https://img.shields.io/badge/🌐_Website-tamiz.pro-FF3366?style=for-the-badge&logoColor=white" alt="Website" />
+  </a>
+  &nbsp;
+  <a href="mailto:tamizrabbi@gmail.com">
+    <img src="https://img.shields.io/badge/✉️_Email-Say_Hello-7928CA?style=for-the-badge&logoColor=white" alt="Email" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/tamiz-uddin">
+    <img src="https://img.shields.io/badge/🐙_GitHub-Follow-00DFD8?style=for-the-badge&logoColor=black" alt="GitHub" />
+  </a>
+</p>
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Website-tamiz.pro-FF3670?style=for-the-badge&logo=googlechrome&logoColor=white)](https://tamiz.pro)
-[![Email](https://img.shields.io/badge/Gmail-tamizrabbi@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tamizrabbi@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tamiz-uddin)
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7B2FF7,100:FF3670&height=140&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00DFD8,50:7928CA,100:FF3366&height=140&section=footer" width="100%" alt="Footer Wave" />
 
 </div>
+
