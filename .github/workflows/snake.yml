@@ -1,4 +1,4 @@
-name: Profile graphics (snake + activity)
+name: Profile graphics (activity card)
 
 on:
   schedule:
@@ -24,11 +24,11 @@ jobs:
             dist/snake-dark.svg?palette=github-dark&color_snake=#C5A059&color_dots=#161b22,#2d1b4e,#4c2889,#7928CA,#38BDF8
             dist/snake-light.svg?color_snake=#7928CA
 
-      - name: Draw the activity chart
+      - name: Draw the combined activity card
         run: |
           # snk runs in a container and leaves dist/ owned by root
           sudo chown -R "$(id -u):$(id -g)" dist
-          python3 .github/scripts/activity.py "${{ github.repository_owner }}" dist/activity.svg
+          python3 .github/scripts/card.py "${{ github.repository_owner }}" dist/snake-dark.svg dist/github-activity.svg
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
