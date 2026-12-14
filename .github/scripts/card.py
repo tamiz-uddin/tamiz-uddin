@@ -153,7 +153,7 @@ svg.append(f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" 
   <g font-family="{FONT}">
     <text x="{PAD + 4}" y="40" font-size="18" font-weight="700" fill="#F3F4F6">GitHub activity</text>
     <text x="{PAD + 152}" y="40" font-size="13" fill="#6B7280" font-family="{MONO}">@{user}</text>
-    <text x="{W - PAD - 4}" y="40" text-anchor="end" font-size="11" fill="#6B7280">updated {fmt(today)} · UTC</text>''')
+    <text x="{W - PAD - 4}" y="40" text-anchor="end" font-size="11" fill="#6B7280">updated {fmt(today)}</text>''')
 
 # ---------- stats row ----------
 tw = (W - 2 * PAD - 2 * 16) / 3
