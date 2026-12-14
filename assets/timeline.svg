@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="240" viewBox="0 0 860 240" role="img" aria-label="Shipping log: APIX, Relay, PC Optimizer, Layoff OS and Page Agent releases, November to December 2026">
+  <defs>
+    <linearGradient id="tl" gradientUnits="userSpaceOnUse" x1="50" y1="0" x2="810" y2="0"><stop offset="0" stop-color="#38BDF8"/><stop offset=".5" stop-color="#7928CA"/><stop offset="1" stop-color="#C5A059"/></linearGradient>
+  </defs>
+  <rect width="860" height="240" rx="14" fill="#0A0D14"/>
+  <text x="24" y="30" font-family="JetBrains Mono, Consolas, monospace" font-size="12" fill="#6B7280">// shipping log</text>
+  <g transform="translate(0,22)">
+  <line x1="50" y1="120" x2="810" y2="120" stroke="#1F2430" stroke-width="3" stroke-linecap="round"/>
+  <line x1="50" y1="120" x2="810" y2="120" stroke="url(#tl)" stroke-width="3" stroke-linecap="round" stroke-dasharray="860" stroke-dashoffset="860">
+    <animate attributeName="stroke-dashoffset" from="860" to="0" dur="3.2s" begin="0.2s" fill="freeze"/>
+  </line>
+  <circle r="4" fill="#fff" opacity=".9"><animateMotion path="M50,120 H810" dur="5s" begin="3.4s" repeatCount="indefinite"/></circle>
+  <g font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.60s" dur="0.4s" fill="freeze"/>
+      <circle cx="90" cy="120" r="14" fill="#38BDF8" opacity=".25"><animate attributeName="r" values="10;18;10" dur="2.4s" begin="0.60s" repeatCount="indefinite"/></circle>
+      <circle cx="90" cy="120" r="7" fill="#38BDF8" stroke="#0A0D14" stroke-width="2"/>
+      <line x1="90" y1="106" x2="90" y2="84" stroke="#38BDF8" stroke-opacity=".5" stroke-dasharray="3 3"/>
+      <text x="90" y="46" text-anchor="middle" font-size="11" fill="#6B7280" font-family="JetBrains Mono, Consolas, monospace">23 Nov 2026</text>
+      <text x="90" y="64" text-anchor="middle" font-size="15" font-weight="700" fill="#F3F4F6">APIX</text>
+      <text x="90" y="80" text-anchor="middle" font-size="11" fill="#9CA3AF">v0.1.0 · API workstation</text>
+    </g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.15s" dur="0.4s" fill="freeze"/>
+      <circle cx="260" cy="120" r="14" fill="#7928CA" opacity=".25"><animate attributeName="r" values="10;18;10" dur="2.4s" begin="1.15s" repeatCount="indefinite"/></circle>
+      <circle cx="260" cy="120" r="7" fill="#7928CA" stroke="#0A0D14" stroke-width="2"/>
+      <line x1="260" y1="134" x2="260" y2="128" stroke="#7928CA" stroke-opacity=".5" stroke-dasharray="3 3"/>
+      <text x="260" y="144" text-anchor="middle" font-size="11" fill="#6B7280" font-family="JetBrains Mono, Consolas, monospace">26 Nov 2026</text>
+      <text x="260" y="162" text-anchor="middle" font-size="15" font-weight="700" fill="#F3F4F6">Relay</text>
+      <text x="260" y="178" text-anchor="middle" font-size="11" fill="#9CA3AF">v0.2.0 · local-first API client</text>
+    </g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.70s" dur="0.4s" fill="freeze"/>
+      <circle cx="430" cy="120" r="14" fill="#2563EB" opacity=".25"><animate attributeName="r" values="10;18;10" dur="2.4s" begin="1.70s" repeatCount="indefinite"/></circle>
+      <circle cx="430" cy="120" r="7" fill="#2563EB" stroke="#0A0D14" stroke-width="2"/>
+      <line x1="430" y1="106" x2="430" y2="84" stroke="#2563EB" stroke-opacity=".5" stroke-dasharray="3 3"/>
+      <text x="430" y="46" text-anchor="middle" font-size="11" fill="#6B7280" font-family="JetBrains Mono, Consolas, monospace">05 Dec 2026</text>
+      <text x="430" y="64" text-anchor="middle" font-size="15" font-weight="700" fill="#F3F4F6">PC Optimizer</text>
+      <text x="430" y="80" text-anchor="middle" font-size="11" fill="#9CA3AF">v4.1.0 · WinUI 3 + .NET 10</text>
+    </g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="2.25s" dur="0.4s" fill="freeze"/>
+      <circle cx="600" cy="120" r="14" fill="#C5A059" opacity=".25"><animate attributeName="r" values="10;18;10" dur="2.4s" begin="2.25s" repeatCount="indefinite"/></circle>
+      <circle cx="600" cy="120" r="7" fill="#C5A059" stroke="#0A0D14" stroke-width="2"/>
+      <line x1="600" y1="134" x2="600" y2="128" stroke="#C5A059" stroke-opacity=".5" stroke-dasharray="3 3"/>
+      <text x="600" y="144" text-anchor="middle" font-size="11" fill="#6B7280" font-family="JetBrains Mono, Consolas, monospace">08 Dec 2026</text>
+      <text x="600" y="162" text-anchor="middle" font-size="15" font-weight="700" fill="#F3F4F6">Layoff OS</text>
+      <text x="600" y="178" text-anchor="middle" font-size="11" fill="#9CA3AF">build-7 · Arch Linux distro</text>
+    </g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="2.80s" dur="0.4s" fill="freeze"/>
+      <circle cx="770" cy="120" r="14" fill="#28C840" opacity=".25"><animate attributeName="r" values="10;18;10" dur="2.4s" begin="2.80s" repeatCount="indefinite"/></circle>
+      <circle cx="770" cy="120" r="7" fill="#28C840" stroke="#0A0D14" stroke-width="2"/>
+      <line x1="770" y1="106" x2="770" y2="84" stroke="#28C840" stroke-opacity=".5" stroke-dasharray="3 3"/>
+      <text x="770" y="46" text-anchor="middle" font-size="11" fill="#6B7280" font-family="JetBrains Mono, Consolas, monospace">14 Dec 2026</text>
+      <text x="770" y="64" text-anchor="middle" font-size="15" font-weight="700" fill="#F3F4F6">Page Agent</text>
+      <text x="770" y="80" text-anchor="middle" font-size="11" fill="#9CA3AF">open-sourced · MIT</text>
+    </g>
+  </g>
+  </g>
+</svg>

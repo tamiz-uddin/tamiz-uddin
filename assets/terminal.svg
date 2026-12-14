@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="310" viewBox="0 0 860 310" role="img" aria-label="Terminal: Tamiz Uddin, Software Engineer at Star Connect">
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="310" viewBox="0 0 860 310" role="img" aria-label="Terminal: Tamiz Uddin, independent full-stack engineer, open to work">
   <defs>
     <linearGradient id="border" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#C5A059"/><stop offset=".5" stop-color="#7928CA"/><stop offset="1" stop-color="#38BDF8"/>
     </linearGradient>
-    <clipPath id="c0"><rect x="20" y="54" height="28" width="0"><animate attributeName="width" from="0" to="100" begin="0.3s" dur="0.8s" fill="freeze" calcMode="spline" keySplines="0.4 0 0.6 1" keyTimes="0;1"/></rect></clipPath>
-    <clipPath id="c2"><rect x="20" y="116" height="28" width="0"><animate attributeName="width" from="0" to="170" begin="1.8s" dur="0.8s" fill="freeze" calcMode="spline" keySplines="0.4 0 0.6 1" keyTimes="0;1"/></rect></clipPath>
-    <clipPath id="c4"><rect x="20" y="178" height="28" width="0"><animate attributeName="width" from="0" to="170" begin="3.3s" dur="0.8s" fill="freeze" calcMode="spline" keySplines="0.4 0 0.6 1" keyTimes="0;1"/></rect></clipPath>
-    <clipPath id="c6"><rect x="20" y="240" height="28" width="0"><animate attributeName="width" from="0" to="160" begin="4.8s" dur="0.8s" fill="freeze" calcMode="spline" keySplines="0.4 0 0.6 1" keyTimes="0;1"/></rect></clipPath>
+    <clipPath id="c0"><rect x="20" y="54" height="28" width="0"><animate attributeName="width" from="0" to="100" begin="0.3s" dur="0.8s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c2"><rect x="20" y="116" height="28" width="0"><animate attributeName="width" from="0" to="170" begin="1.8s" dur="0.8s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c4"><rect x="20" y="178" height="28" width="0"><animate attributeName="width" from="0" to="170" begin="3.3s" dur="0.8s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c6"><rect x="20" y="240" height="28" width="0"><animate attributeName="width" from="0" to="160" begin="4.8s" dur="0.8s" fill="freeze"/></rect></clipPath>
   </defs>
   <rect x="1" y="1" width="858" height="308" rx="14" fill="#0A0D14" stroke="url(#border)" stroke-width="2">
     <animate attributeName="stroke-opacity" values=".35;.95;.35" dur="4s" repeatCount="indefinite"/>
@@ -16,12 +16,12 @@
   <text x="430" y="25" text-anchor="middle" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="13" fill="#9CA3AF">tamiz@tamiz.pro: ~</text>
   <g font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="16">
     <text x="28" y="74" clip-path="url(#c0)"><tspan fill="#38BDF8">❯</tspan><tspan fill="#E5E7EB"> whoami</tspan></text>
-    <text x="28" y="100" opacity="0"><tspan fill="#C5A059">Tamiz Uddin · Software Engineer @ Star Connect</tspan><animate attributeName="opacity" from="0" to="1" begin="1.3s" dur="0.4s" fill="freeze"/></text>
+    <text x="28" y="100" opacity="0"><tspan fill="#C5A059">Tamiz Uddin · Independent Full-Stack Engineer · Bangladesh</tspan><animate attributeName="opacity" from="0" to="1" begin="1.3s" dur="0.4s" fill="freeze"/></text>
     <text x="28" y="136" clip-path="url(#c2)"><tspan fill="#38BDF8">❯</tspan><tspan fill="#E5E7EB"> cat focus.txt</tspan></text>
-    <text x="28" y="162" opacity="0"><tspan fill="#9CA3AF">Full-stack systems · AI agents &amp; LLM tooling · Real-time web</tspan><animate attributeName="opacity" from="0" to="1" begin="2.8s" dur="0.4s" fill="freeze"/></text>
+    <text x="28" y="162" opacity="0"><tspan fill="#9CA3AF">AI agents · Desktop &amp; mobile apps · Linux · Real-time web</tspan><animate attributeName="opacity" from="0" to="1" begin="2.8s" dur="0.4s" fill="freeze"/></text>
     <text x="28" y="198" clip-path="url(#c4)"><tspan fill="#38BDF8">❯</tspan><tspan fill="#E5E7EB"> ls ~/shipping</tspan></text>
-    <text x="28" y="224" opacity="0"><tspan fill="#A78BFA">fb-page-agent/</tspan><tspan fill="#A78BFA" dx="28">code-model/</tspan><tspan fill="#A78BFA" dx="28">tamiz.pro/</tspan><animate attributeName="opacity" from="0" to="1" begin="4.3s" dur="0.4s" fill="freeze"/></text>
+    <text x="28" y="224" opacity="0"><tspan fill="#A78BFA">fb-page-agent/</tspan><tspan fill="#A78BFA" dx="18">relay/</tspan><tspan fill="#A78BFA" dx="18">layoffos/</tspan><tspan fill="#A78BFA" dx="18">pc-optimizer/</tspan><tspan fill="#A78BFA" dx="18">procam/</tspan><animate attributeName="opacity" from="0" to="1" begin="4.3s" dur="0.4s" fill="freeze"/></text>
     <text x="28" y="260" clip-path="url(#c6)"><tspan fill="#38BDF8">❯</tspan><tspan fill="#E5E7EB"> echo $STATUS</tspan></text>
-    <text x="28" y="286" opacity="0"><tspan fill="#C5A059">Open to freelance projects &amp; collaborations </tspan><tspan fill="#38BDF8">▋<animate attributeName="opacity" values="1;0;1" dur="1s" calcMode="discrete" repeatCount="indefinite"/></tspan><animate attributeName="opacity" from="0" to="1" begin="5.8s" dur="0.4s" fill="freeze"/></text>
+    <text x="28" y="286" opacity="0"><tspan fill="#28C840">● </tspan><tspan fill="#C5A059">Open to work, freelance projects &amp; collaborations </tspan><tspan fill="#38BDF8">▋<animate attributeName="opacity" values="1;0;1" dur="1s" calcMode="discrete" repeatCount="indefinite"/></tspan><animate attributeName="opacity" from="0" to="1" begin="5.8s" dur="0.4s" fill="freeze"/></text>
   </g>
 </svg>
