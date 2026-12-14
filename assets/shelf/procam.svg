@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="352" viewBox="0 0 440 352" role="img" aria-label="ProCam: Camera app with a Liquid Glass UI, portrait bokeh, Smart HDR, lens switching and a pro manual deck.">
+  <defs>
+    <clipPath id="card"><rect width="440" height="352" rx="16"/></clipPath>
+    <clipPath id="cover"><rect width="440" height="200"/></clipPath>
+    <linearGradient id="shade" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0A0D14" stop-opacity="0"/><stop offset="1" stop-color="#0A0D14" stop-opacity=".85"/></linearGradient>
+    <radialGradient id="halo" cx=".5" cy=".55" r=".6"><stop offset="0" stop-color="#F59E0B" stop-opacity=".28"/><stop offset="1" stop-color="#F59E0B" stop-opacity="0"/></radialGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F59E0B"/><stop offset="1" stop-color="#7928CA"/></linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  </defs>
+  <g clip-path="url(#card)" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+    <rect width="440" height="352" fill="#0A0D14"/>
+    <g clip-path="url(#cover)">
+      <rect width="440" height="200" fill="#0C1019"/>
+      <rect width="440" height="200" fill="url(#halo)"/>
+      <g stroke="#ffffff" stroke-opacity=".04"><line x1="0" y1="0" x2="0" y2="200"/><line x1="22" y1="0" x2="22" y2="200"/><line x1="44" y1="0" x2="44" y2="200"/><line x1="66" y1="0" x2="66" y2="200"/><line x1="88" y1="0" x2="88" y2="200"/><line x1="110" y1="0" x2="110" y2="200"/><line x1="132" y1="0" x2="132" y2="200"/><line x1="154" y1="0" x2="154" y2="200"/><line x1="176" y1="0" x2="176" y2="200"/><line x1="198" y1="0" x2="198" y2="200"/><line x1="220" y1="0" x2="220" y2="200"/><line x1="242" y1="0" x2="242" y2="200"/><line x1="264" y1="0" x2="264" y2="200"/><line x1="286" y1="0" x2="286" y2="200"/><line x1="308" y1="0" x2="308" y2="200"/><line x1="330" y1="0" x2="330" y2="200"/><line x1="352" y1="0" x2="352" y2="200"/><line x1="374" y1="0" x2="374" y2="200"/><line x1="396" y1="0" x2="396" y2="200"/><line x1="418" y1="0" x2="418" y2="200"/><line x1="0" y1="0" x2="440" y2="0"/><line x1="0" y1="22" x2="440" y2="22"/><line x1="0" y1="44" x2="440" y2="44"/><line x1="0" y1="66" x2="440" y2="66"/><line x1="0" y1="88" x2="440" y2="88"/><line x1="0" y1="110" x2="440" y2="110"/><line x1="0" y1="132" x2="440" y2="132"/><line x1="0" y1="154" x2="440" y2="154"/><line x1="0" y1="176" x2="440" y2="176"/><line x1="0" y1="198" x2="440" y2="198"/></g>
+      
+      <g transform="translate(220,100)">
+        <circle r="78" fill="none" stroke="#2A2E39" stroke-width="10"/>
+        <circle r="78" fill="none" stroke="#F59E0B" stroke-opacity=".5" stroke-width="2" stroke-dasharray="4 8">
+          <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="30s" repeatCount="indefinite"/>
+        </circle>
+        <circle r="62" fill="#0A0D14" stroke="#1F2430" stroke-width="3"/>
+        <g><path d="M0,-58 L40,-20 L0,-6 Z" fill="#F59E0B" fill-opacity="0.25" transform="rotate(0)"/><path d="M0,-58 L40,-20 L0,-6 Z" fill="#F59E0B" fill-opacity="0.33" transform="rotate(60)"/><path d="M0,-58 L40,-20 L0,-6 Z" fill="#F59E0B" fill-opacity="0.41000000000000003" transform="rotate(120)"/><path d="M0,-58 L40,-20 L0,-6 Z" fill="#F59E0B" fill-opacity="0.25" transform="rotate(180)"/><path d="M0,-58 L40,-20 L0,-6 Z" fill="#F59E0B" fill-opacity="0.33" transform="rotate(240)"/><path d="M0,-58 L40,-20 L0,-6 Z" fill="#F59E0B" fill-opacity="0.41000000000000003" transform="rotate(300)"/><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="14s" repeatCount="indefinite"/></g>
+        <circle r="14" fill="#0A0D14"><animate attributeName="r" values="12;22;12" dur="5s" repeatCount="indefinite"/></circle>
+        <circle cx="-20" cy="-24" r="6" fill="#fff" opacity=".35"/>
+      </g>
+      <text x="24" y="186" font-size="11" fill="#9CA3AF" font-family="JetBrains Mono, Consolas, monospace">f/1.4 · ISO 100 · 1/250</text>
+      <text x="416" y="186" text-anchor="end" font-size="11" fill="#F59E0B" font-family="JetBrains Mono, Consolas, monospace">PORTRAIT</text>
+      <rect width="440" height="200" fill="url(#shade)"/>
+    </g>
+    <rect x="-160" y="0" width="120" height="200" fill="url(#sheen)" transform="skewX(-20)">
+      <animate attributeName="x" values="-160;-160;600" keyTimes="0;.7;1" dur="7s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="16" y="16" width="97" height="24" rx="12" fill="#0A0D14" fill-opacity=".75" stroke="#F59E0B" stroke-opacity=".6"/>
+    <text x="64" y="32" text-anchor="middle" font-size="11.5" font-weight="600" fill="#F3F4F6">Android app</text>
+    <text x="22" y="234" font-size="20" font-weight="800" fill="#F3F4F6">ProCam</text>
+    <text x="418" y="233" text-anchor="end" font-size="11" fill="#F59E0B">Open source</text>
+    <text x="22" y="256" font-size="12.5" fill="#9CA3AF">Camera app with a Liquid Glass UI, portrait bokeh,</text>
+    <text x="22" y="274" font-size="12.5" fill="#9CA3AF">Smart HDR, lens switching and a pro manual deck.</text>
+    <rect x="22" y="290" width="63" height="24" rx="12" fill="#121722" stroke="#F59E0B" stroke-opacity=".45"/><text x="54" y="306" text-anchor="middle" font-size="12" fill="#E5E7EB">Kotlin</text><rect x="93" y="290" width="126" height="24" rx="12" fill="#121722" stroke="#F59E0B" stroke-opacity=".45"/><text x="156" y="306" text-anchor="middle" font-size="12" fill="#E5E7EB">Jetpack Compose</text><rect x="227" y="290" width="70" height="24" rx="12" fill="#121722" stroke="#F59E0B" stroke-opacity=".45"/><text x="262" y="306" text-anchor="middle" font-size="12" fill="#E5E7EB">CameraX</text>
+    <text x="418" y="336" text-anchor="end" font-size="11.5" fill="#6B7280">View on GitHub →</text>
+    <rect x="22" y="330" width="40" height="3" rx="1.5" fill="#F59E0B"/>
+  </g>
+  <rect x=".75" y=".75" width="438.5" height="350.5" rx="15.5" fill="none" stroke="url(#edge)" stroke-opacity=".45" stroke-width="1.5">
+    <animate attributeName="stroke-opacity" values=".25;.7;.25" dur="5s" repeatCount="indefinite"/>
+  </rect>
+</svg>
