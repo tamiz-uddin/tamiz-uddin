@@ -420,23 +420,8 @@ Worked across the stack on the company's platform, in private repositories:
 
 <br/>
 
-<img width="98%" src="https://streak-stats.demolab.com?user=tamiz-uddin&theme=radical&background=0A0D14&border=2A2E39&stroke=2A2E39&ring=C5A059&fire=C5A059&currStreakLabel=38BDF8&sideLabels=9CA3AF&dates=9CA3AF&sideNums=FFFFFF&currStreakNum=FFFFFF" alt="GitHub Streak" />
-
-<br/><br/>
-
-<p><b>📈 Activity Graph</b></p>
-<!-- Drawn daily by .github/scripts/activity.py into the "output" branch -->
-<img width="98%" src="https://raw.githubusercontent.com/tamiz-uddin/tamiz-uddin/output/activity.svg" alt="Contributions over the last 31 days" />
-
-<br/><br/>
-
-<p><b>🐍 Contribution Snake</b></p>
-<!-- Generated daily by .github/workflows/snake.yml into the "output" branch -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tamiz-uddin/tamiz-uddin/output/snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tamiz-uddin/tamiz-uddin/output/snake-light.svg" />
-  <img width="98%" alt="Contribution snake" src="https://raw.githubusercontent.com/tamiz-uddin/tamiz-uddin/output/snake-dark.svg" />
-</picture>
+<!-- One card: streaks, last 31 days and the snake. Drawn daily by .github/scripts/card.py into the "output" branch -->
+<img width="98%" src="https://raw.githubusercontent.com/tamiz-uddin/tamiz-uddin/output/github-activity.svg" alt="GitHub activity: total contributions, current and longest streak, last 31 days and contribution snake" />
 
 </div>
 
