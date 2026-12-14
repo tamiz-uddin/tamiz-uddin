@@ -32,6 +32,7 @@
 <!-- Quick Navigation -->
 <p align="center">
   <b><a href="#-about-me">About</a></b> &nbsp;•&nbsp;
+  <b><a href="#-experience">Experience</a></b> &nbsp;•&nbsp;
   <b><a href="#-shipping-log">Shipping Log</a></b> &nbsp;•&nbsp;
   <b><a href="#-spotlight-page-agent">Spotlight</a></b> &nbsp;•&nbsp;
   <b><a href="#-the-build-shelf">Projects</a></b> &nbsp;•&nbsp;
@@ -76,6 +77,26 @@ I'm a **full-stack engineer who likes owning the whole product**: the backend, t
 - 🐧 **A whole operating system**: Layoff OS, an Arch Linux distribution with its own desktop theme, installer and package updates.
 - 📱 **Mobile apps**: a Kotlin + CameraX camera app, a Flutter video editor, and a React Native audio player.
 - 🏛️ **Production web platforms** for clients: e-governance, ERP and e-commerce.
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
+
+<!-- ==================== EXPERIENCE ==================== -->
+## 💼 Experience
+
+<div align="center">
+  <img src="assets/experience.svg" width="96%" alt="Software Engineer at Starconnect (Tech To Cloud), April to December 2026: 459 commits across 7 services and apps" />
+</div>
+
+<br/>
+
+**Software Engineer · Starconnect (Tech To Cloud)** · *April 2026 – December 2026*
+
+Worked across the stack on the company's platform, in private repositories:
+
+- 🌐 **Web app**: Next.js and React with Redux, real-time messaging over Socket.IO, and in-app audio/video calling.
+- ⚙️ **Backend services**: TypeScript services behind an API gateway that routes requests to internal services and handles token-based authentication.
+- 🛠️ **Admin tools**: internal dashboards for running the platform.
+- 📦 Docker-based delivery, across 7 services and apps (459 commits).
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
@@ -277,6 +298,8 @@ I'm a **full-stack engineer who likes owning the whole product**: the backend, t
     </td>
   </tr>
 </table>
+
+<p align="center"><sub>🔒 Plus 9 more private client repositories in property tax, publishing, catering and finance tools. Details on request.</sub></p>
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 

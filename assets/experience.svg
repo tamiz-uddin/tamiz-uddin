@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="200" viewBox="0 0 860 200" role="img" aria-label="Experience: Software Engineer at Starconnect (Tech To Cloud), April to December 2026, 459 commits across 7 repositories">
+  <defs>
+    <linearGradient id="bar" gradientUnits="userSpaceOnUse" x1="40" y1="0" x2="820" y2="0">
+      <stop offset="0" stop-color="#38BDF8"/><stop offset=".5" stop-color="#7928CA"/><stop offset="1" stop-color="#C5A059"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#C5A059"/><stop offset=".5" stop-color="#7928CA"/><stop offset="1" stop-color="#38BDF8"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="858" height="198" rx="14" fill="#0A0D14" stroke="url(#edge)" stroke-width="1.5">
+    <animate attributeName="stroke-opacity" values=".3;.9;.3" dur="4s" repeatCount="indefinite"/>
+  </rect>
+  <g font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="40" y="46" font-size="20" font-weight="700" fill="#F3F4F6">Software Engineer</text>
+    <text x="40" y="70" font-size="14" fill="#C5A059">Starconnect (Tech To Cloud)</text>
+    <text x="820" y="46" text-anchor="end" font-size="13" fill="#9CA3AF" font-family="JetBrains Mono, Consolas, monospace">Apr 2026 – Dec 2026</text>
+    <text x="820" y="70" text-anchor="end" font-size="12" fill="#6B7280" font-family="JetBrains Mono, Consolas, monospace">past role</text>
+
+    <rect x="40" y="96" width="780" height="6" rx="3" fill="#1F2430"/>
+    <rect x="40" y="96" width="0" height="6" rx="3" fill="url(#bar)">
+      <animate attributeName="width" from="0" to="780" dur="2.2s" begin="0.3s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.3 0 0.2 1"/>
+    </rect>
+    <circle cx="40" cy="99" r="5" fill="#fff" opacity="0">
+      <animate attributeName="opacity" from="0" to="1" begin="0.3s" dur="0.2s" fill="freeze"/>
+      <animate attributeName="cx" from="40" to="820" dur="2.2s" begin="0.3s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.3 0 0.2 1"/>
+    </circle>
+
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.2s" dur="0.5s" fill="freeze"/>
+      <text x="40" y="150" font-size="30" font-weight="800" fill="#F3F4F6">459</text>
+      <text x="40" y="172" font-size="12" fill="#9CA3AF">commits</text>
+    </g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.6s" dur="0.5s" fill="freeze"/>
+      <text x="230" y="150" font-size="30" font-weight="800" fill="#F3F4F6">7</text>
+      <text x="230" y="172" font-size="12" fill="#9CA3AF">services &amp; apps</text>
+    </g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="2.0s" dur="0.5s" fill="freeze"/>
+      <text x="420" y="150" font-size="30" font-weight="800" fill="#F3F4F6">8+</text>
+      <text x="420" y="172" font-size="12" fill="#9CA3AF">months</text>
+    </g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="2.4s" dur="0.5s" fill="freeze"/>
+      <text x="610" y="150" font-size="18" font-weight="700" fill="#38BDF8">Web · API · Real-time</text>
+      <text x="610" y="172" font-size="12" fill="#9CA3AF">full-stack, TypeScript</text>
+    </g>
+  </g>
+</svg>
