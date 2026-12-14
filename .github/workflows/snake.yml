@@ -25,7 +25,10 @@ jobs:
             dist/snake-light.svg?color_snake=#7928CA
 
       - name: Draw the activity chart
-        run: python3 .github/scripts/activity.py "${{ github.repository_owner }}" dist/activity.svg
+        run: |
+          # snk runs in a container and leaves dist/ owned by root
+          sudo chown -R "$(id -u):$(id -g)" dist
+          python3 .github/scripts/activity.py "${{ github.repository_owner }}" dist/activity.svg
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
