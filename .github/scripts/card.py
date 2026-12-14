@@ -67,6 +67,31 @@ for ds in dates:
     else:
         run = 0
 
+# public profile numbers and languages (public data only, so the daily job sees the same)
+prof = gql("""query($l:String!){user(login:$l){followers{totalCount}
+  repositories(ownerAffiliations:OWNER,isFork:false,privacy:PUBLIC,first:100){totalCount
+    nodes{languages(first:10,orderBy:{field:SIZE,direction:DESC}){edges{size node{name color}}}}}}}""", l=user)["user"]
+followers = prof["followers"]["totalCount"]
+public_repos = prof["repositories"]["totalCount"]
+lang_size, lang_colour = {}, {}
+for repo in prof["repositories"]["nodes"]:
+    for e in repo["languages"]["edges"]:
+        lang_size[e["node"]["name"]] = lang_size.get(e["node"]["name"], 0) + e["size"]
+        lang_colour[e["node"]["name"]] = e["node"]["color"] or "#6B7280"
+lang_total = sum(lang_size.values()) or 1
+langs = sorted(lang_size.items(), key=lambda kv: -kv[1])
+top_langs = [(n, v / lang_total, lang_colour[n]) for n, v in langs[:6]]
+other = 1 - sum(p for _, p, _ in top_langs)
+if other > 0.001:
+    top_langs.append(("Other", other, "#4B5563"))
+
+year = today.year
+year_days = [d for d in dates if d.startswith(f"{year}-")]
+year_total = sum(days[d] for d in year_days)
+year_active = sum(1 for d in year_days if days[d])
+best_day = max(dates, key=lambda d: days[d])
+avg_active = round(total / max(1, sum(1 for d in dates if days[d])), 1)
+
 last31 = dates[-31:]
 counts = [days[d] for d in last31]
 
@@ -109,12 +134,13 @@ def fade(begin, inner, dy=8):
 W, PAD = 900, 20
 svg = []
 STATS_Y, STATS_H = 64, 190
-CHART_Y, CHART_H = STATS_Y + STATS_H + 16, 250
+ROW2_Y, ROW2_H = STATS_Y + STATS_H + 16, 206
+CHART_Y, CHART_H = ROW2_Y + ROW2_H + 16, 250
 SNAKE_Y, SNAKE_H = CHART_Y + CHART_H + 16, 206
 H = SNAKE_Y + SNAKE_H + PAD
 
 svg.append(f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img"
-  aria-label="GitHub activity for {user}: {total:,} contributions since {fmt(first)}, current streak {cur_len} days, longest streak {best_len} days, {sum(counts)} contributions in the last 31 days">
+  aria-label="GitHub activity for {user}: {total:,} contributions since {fmt(first)}, current streak {cur_len} days, longest streak {best_len} days, {sum(counts)} contributions in the last 31 days; top languages {", ".join(f"{n} {p * 100:.0f}%" for n, p, _ in top_langs)}">
   <defs>
     <linearGradient id="k-edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#C5A059"/><stop offset=".5" stop-color="#7928CA"/><stop offset="1" stop-color="#38BDF8"/></linearGradient>
     <linearGradient id="k-ring" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#38BDF8"/><stop offset=".5" stop-color="#7928CA"/><stop offset="1" stop-color="#C5A059"/></linearGradient>
@@ -163,6 +189,48 @@ svg.append(fade(0.7, f'<text x="{cx[1]:.0f}" y="{STATS_Y + 152}" text-anchor="mi
 svg.append(counter(f"{cx[2]:.0f}", STATS_Y + 92, best_len, 40, 0.7))
 svg.append(fade(0.8, f'<text x="{cx[2]:.0f}" y="{STATS_Y + 128}" text-anchor="middle" font-size="14" fill="#9CA3AF">Longest streak</text>'
                      f'<text x="{cx[2]:.0f}" y="{STATS_Y + 152}" text-anchor="middle" font-size="12" fill="#6B7280">{span(best_start, best_end)}</text>', 0))
+
+# ---------- at a glance + top languages ----------
+hw = (W - 2 * PAD - 16) / 2
+lx, rx = PAD, PAD + hw + 16
+svg.append(fade(0.45, f'<rect x="{lx}" y="{ROW2_Y}" width="{hw:.0f}" height="{ROW2_H}" rx="14" fill="#10141E" stroke="#1F2430"/>'
+                      f'<rect x="{rx:.0f}" y="{ROW2_Y}" width="{hw:.0f}" height="{ROW2_H}" rx="14" fill="#10141E" stroke="#1F2430"/>'
+                      f'<text x="{lx + 18}" y="{ROW2_Y + 28}" font-size="15" font-weight="700" fill="#F3F4F6">At a glance</text>'
+                      f'<text x="{rx + 18:.0f}" y="{ROW2_Y + 28}" font-size="15" font-weight="700" fill="#F3F4F6">Top languages</text>'
+                      f'<text x="{rx + hw - 18:.0f}" y="{ROW2_Y + 28}" text-anchor="end" font-size="11" fill="#6B7280">across {public_repos} public repos</text>'))
+glance = [
+    (f"{year_total:,}", f"contributions in {year}", "#C5A059"),
+    (f"{year_active}", f"active days in {year}", "#38BDF8"),
+    (f"{days[best_day]}", f"best day · {as_date(best_day).day} {as_date(best_day):%b %Y}", "#A78BFA"),
+    (f"{avg_active:g}", "per active day, on average", "#F3F4F6"),
+    (f"{public_repos}", "public repositories", "#F3F4F6"),
+    (f"{followers}", "followers", "#F3F4F6"),
+]
+gw = (hw - 36) / 2
+for i, (num, label, colour) in enumerate(glance):
+    gx = lx + 18 + (i % 2) * gw
+    gy = ROW2_Y + 66 + (i // 2) * 48
+    svg.append(fade(0.6 + i * 0.1,
+        f'<text x="{gx:.0f}" y="{gy}" font-size="22" font-weight="800" fill="{colour}">{num}</text>'
+        f'<text x="{gx:.0f}" y="{gy + 17}" font-size="11.5" fill="#9CA3AF">{label}</text>'))
+
+bx, by, bw = rx + 18, ROW2_Y + 48, hw - 36
+svg.append(f'<clipPath id="k-bar"><rect x="{bx:.0f}" y="{by}" width="0" height="12" rx="6">'
+           f'<animate attributeName="width" from="0" to="{bw:.0f}" begin="0.7s" dur="1.3s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.3 0 0.2 1"/></rect></clipPath>')
+segs, cx0 = [], bx
+for name, share, colour in top_langs:
+    w = share * bw
+    segs.append(f'<rect x="{cx0:.1f}" y="{by}" width="{w + 0.5:.1f}" height="12" fill="{colour}"><title>{name} {share * 100:.1f}%</title></rect>')
+    cx0 += w
+svg.append(f'<rect x="{bx:.0f}" y="{by}" width="{bw:.0f}" height="12" rx="6" fill="#1F2430"/><g clip-path="url(#k-bar)">{"".join(segs)}</g>')
+for i, (name, share, colour) in enumerate(top_langs):
+    col, row = i % 2, i // 2
+    tx = bx + col * (bw / 2)
+    ty = by + 42 + row * 28
+    svg.append(fade(0.9 + i * 0.08,
+        f'<circle cx="{tx + 5:.0f}" cy="{ty - 4}" r="5" fill="{colour}"/>'
+        f'<text x="{tx + 18:.0f}" y="{ty}" font-size="13" fill="#E5E7EB">{name}</text>'
+        f'<text x="{tx + bw / 2 - 16:.0f}" y="{ty}" text-anchor="end" font-size="12" fill="#9CA3AF" font-family="{MONO}">{share * 100:.1f}%</text>', 0))
 
 # ---------- 31-day chart ----------
 svg.append(fade(0.5, f'<rect x="{PAD}" y="{CHART_Y}" width="{W - 2 * PAD}" height="{CHART_H}" rx="14" fill="#10141E" stroke="#1F2430"/>'))

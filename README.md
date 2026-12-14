@@ -407,21 +407,8 @@ Worked across the stack on the company's platform, in private repositories:
 
 <div align="center">
 
-<table border="0">
-  <tr>
-    <td align="center" width="50%">
-      <img src="https://github-readme-stats.vercel.app/api?username=tamiz-uddin&show_icons=true&theme=radical&hide_border=true&bg_color=0A0D14&title_color=C5A059&icon_color=38BDF8&text_color=9CA3AF" width="100%" alt="GitHub Stats" />
-    </td>
-    <td align="center" width="50%">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tamiz-uddin&layout=compact&theme=radical&hide_border=true&bg_color=0A0D14&title_color=C5A059&text_color=9CA3AF" width="100%" alt="Top Languages" />
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-<!-- One card: streaks, last 31 days and the snake. Drawn daily by .github/scripts/card.py into the "output" branch -->
-<img width="98%" src="https://raw.githubusercontent.com/tamiz-uddin/tamiz-uddin/output/github-activity.svg" alt="GitHub activity: total contributions, current and longest streak, last 31 days and contribution snake" />
+<!-- One card: streaks, stats, top languages, last 31 days and the snake. Drawn daily by .github/scripts/card.py into the "output" branch -->
+<img width="98%" src="https://raw.githubusercontent.com/tamiz-uddin/tamiz-uddin/output/github-activity.svg" alt="GitHub activity: total contributions, current and longest streak, stats, top languages, last 31 days and contribution snake" />
 
 </div>
 
