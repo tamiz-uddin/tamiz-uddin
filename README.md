@@ -425,7 +425,8 @@ Worked across the stack on the company's platform, in private repositories:
 <br/><br/>
 
 <p><b>📈 Activity Graph</b></p>
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=tamiz-uddin&bg_color=0A0D14&color=C5A059&line=7928CA&point=38BDF8&area=true&area_color=7928CA&hide_border=true" alt="Activity Graph" />
+<!-- Drawn daily by .github/scripts/activity.py into the "output" branch -->
+<img width="98%" src="https://raw.githubusercontent.com/tamiz-uddin/tamiz-uddin/output/activity.svg" alt="Contributions over the last 31 days" />
 
 <br/><br/>
 
