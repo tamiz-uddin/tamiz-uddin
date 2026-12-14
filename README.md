@@ -89,7 +89,7 @@ I'm a **full-stack engineer who likes owning the whole product**: the backend, t
 
 <br/>
 
-**Software Engineer · Starconnect (Tech To Cloud)** · *April 2026 – December 2026*
+**Software Engineer · Starconnect (Tech To Cloud)** · Full-time · *April 2026 – December 2026*
 
 Worked across the stack on the company's platform, in private repositories:
 
