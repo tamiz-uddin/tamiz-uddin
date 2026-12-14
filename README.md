@@ -93,10 +93,55 @@ I'm a **full-stack engineer who likes owning the whole product**: the backend, t
 
 Worked across the stack on the company's platform, in private repositories:
 
-- 🌐 **Web app**: Next.js and React with Redux, real-time messaging over Socket.IO, and in-app audio/video calling.
-- ⚙️ **Backend services**: TypeScript services behind an API gateway that routes requests to internal services and handles token-based authentication.
-- 🛠️ **Admin tools**: internal dashboards for running the platform.
-- 📦 Docker-based delivery, across 7 services and apps (459 commits).
+- 🌐 **Web app**: a Next.js and React app with real-time messaging, in-app audio/video calls and an interactive whiteboard, a rich-text editor, and passkey sign-in.
+- ⚙️ **Backend services**: NestJS microservices that talk over RabbitMQ, run BullMQ background jobs, and use Elasticsearch for search and AWS Bedrock with a vector database for AI features. They sit behind an Express API gateway with JWT authentication.
+- 🛠️ **Admin panel**: Laravel with Inertia.js and React, for running the platform.
+- 🚀 **Delivery**: every service in Docker, with GitHub Actions CI and GitOps-style deploys, across 7 services and apps (459 commits).
+
+<details open>
+<summary><b>🧩 Technologies used in these projects</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,redux,tailwind,nestjs,express,mysql,postgres,redis,elasticsearch,rabbitmq,aws,firebase,laravel,php,jest,vitest,docker,githubactions&perline=10" alt="Main technologies" />
+</p>
+
+<table>
+  <tr>
+    <td width="22%"><b>🌐 Frontend</b></td>
+    <td><img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" /> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white" alt="Redux Toolkit" /> <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" /> <img src="https://img.shields.io/badge/Radix_UI-161618?style=flat-square&logo=radixui&logoColor=white" alt="Radix UI" /> <img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white" alt="Framer Motion" /> <img src="https://img.shields.io/badge/React_Hook_Form-EC5990?style=flat-square&logo=reacthookform&logoColor=white" alt="React Hook Form" /> <img src="https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white" alt="Zod" /> <img src="https://img.shields.io/badge/TanStack_Table-FF4154?style=flat-square&logo=reacttable&logoColor=white" alt="TanStack Table" /> <img src="https://img.shields.io/badge/Lexical_editor-2A2E39?style=flat-square" alt="Lexical editor" /> <img src="https://img.shields.io/badge/Recharts-22B5BF?style=flat-square" alt="Recharts" /></td>
+  </tr>
+  <tr>
+    <td width="22%"><b>⚡ Real-time & media</b></td>
+    <td><img src="https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="Socket.IO" /> <img src="https://img.shields.io/badge/Pusher-300D4F?style=flat-square&logo=pusher&logoColor=white" alt="Pusher" /> <img src="https://img.shields.io/badge/Agora_RTC-099DFD?style=flat-square&logo=agora&logoColor=white" alt="Agora RTC" /> <img src="https://img.shields.io/badge/Interactive_whiteboard-2A2E39?style=flat-square" alt="Interactive whiteboard" /> <img src="https://img.shields.io/badge/HLS.js-2A2E39?style=flat-square" alt="HLS.js" /> <img src="https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white" alt="FFmpeg" /></td>
+  </tr>
+  <tr>
+    <td width="22%"><b>⚙️ Backend & APIs</b></td>
+    <td><img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" alt="NestJS" /> <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" /> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" /> <img src="https://img.shields.io/badge/TypeORM-FE0803?style=flat-square&logo=typeorm&logoColor=white" alt="TypeORM" /> <img src="https://img.shields.io/badge/Sequelize-52B0E7?style=flat-square&logo=sequelize&logoColor=white" alt="Sequelize" /> <img src="https://img.shields.io/badge/Passport-34E27A?style=flat-square&logo=passport&logoColor=black" alt="Passport" /> <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT" /> <img src="https://img.shields.io/badge/WebAuthn_passkeys-3423A6?style=flat-square&logo=webauthn&logoColor=white" alt="WebAuthn passkeys" /> <img src="https://img.shields.io/badge/Google_OAuth-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google OAuth" /></td>
+  </tr>
+  <tr>
+    <td width="22%"><b>🗄️ Data & messaging</b></td>
+    <td><img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" /> <img src="https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white" alt="Elasticsearch" /> <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white" alt="RabbitMQ" /> <img src="https://img.shields.io/badge/BullMQ-E0234E?style=flat-square" alt="BullMQ" /> <img src="https://img.shields.io/badge/Milvus_vector_DB-00A1EA?style=flat-square&logo=milvus&logoColor=white" alt="Milvus vector DB" /></td>
+  </tr>
+  <tr>
+    <td width="22%"><b>☁️ Cloud, AI & notifications</b></td>
+    <td><img src="https://img.shields.io/badge/AWS_S3-569A31?style=flat-square" alt="AWS S3" /> <img src="https://img.shields.io/badge/AWS_Bedrock-232F3E?style=flat-square" alt="AWS Bedrock" /> <img src="https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white" alt="Firebase" /> <img src="https://img.shields.io/badge/Apple_Push_(APNs)-000000?style=flat-square&logo=apple&logoColor=white" alt="Apple Push (APNs)" /> <img src="https://img.shields.io/badge/Resend-000000?style=flat-square&logo=resend&logoColor=white" alt="Resend" /> <img src="https://img.shields.io/badge/SendGrid-1A82E2?style=flat-square" alt="SendGrid" /></td>
+  </tr>
+  <tr>
+    <td width="22%"><b>🛠️ Admin panel</b></td>
+    <td><img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" /> <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" /> <img src="https://img.shields.io/badge/Inertia.js-9553E9?style=flat-square&logo=inertia&logoColor=white" alt="Inertia.js" /> <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" /></td>
+  </tr>
+  <tr>
+    <td width="22%"><b>🧪 Testing & quality</b></td>
+    <td><img src="https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white" alt="Jest" /> <img src="https://img.shields.io/badge/Supertest-2A2E39?style=flat-square" alt="Supertest" /> <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest" /> <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square" alt="Playwright" /> <img src="https://img.shields.io/badge/Testing_Library-E33332?style=flat-square&logo=testinglibrary&logoColor=white" alt="Testing Library" /> <img src="https://img.shields.io/badge/Storybook-FF4785?style=flat-square&logo=storybook&logoColor=white" alt="Storybook" /> <img src="https://img.shields.io/badge/Percy-9E66BF?style=flat-square&logo=percy&logoColor=white" alt="Percy" /> <img src="https://img.shields.io/badge/MSW-FF6A33?style=flat-square&logo=mockserviceworker&logoColor=white" alt="MSW" /> <img src="https://img.shields.io/badge/ESLint-4B32C3?style=flat-square&logo=eslint&logoColor=white" alt="ESLint" /> <img src="https://img.shields.io/badge/Biome-60A5FA?style=flat-square&logo=biome&logoColor=white" alt="Biome" /> <img src="https://img.shields.io/badge/Commitlint-000000?style=flat-square&logo=commitlint&logoColor=white" alt="Commitlint" /> <img src="https://img.shields.io/badge/semantic--release-494949?style=flat-square&logo=semanticrelease&logoColor=white" alt="semantic-release" /></td>
+  </tr>
+  <tr>
+    <td width="22%"><b>🚀 DevOps</b></td>
+    <td><img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" /> <img src="https://img.shields.io/badge/Docker_Compose-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker Compose" /> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" /> <img src="https://img.shields.io/badge/GHCR-181717?style=flat-square&logo=github&logoColor=white" alt="GHCR" /> <img src="https://img.shields.io/badge/GitOps_deploys-2A2E39?style=flat-square" alt="GitOps deploys" /> <img src="https://img.shields.io/badge/LocalStack-2A2E39?style=flat-square" alt="LocalStack" /></td>
+  </tr>
+</table>
+
+</details>
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
