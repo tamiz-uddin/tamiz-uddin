@@ -5,7 +5,7 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0D14,35:C5A059,70:7928CA,100:38BDF8&height=220&section=header&text=Tamiz%20Uddin&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20Engineer%20%E2%80%A2%20Systems%20Architect%20%40%20Star%20Connect&descSize=18&descAlignY=58" width="100%" alt="Tamiz Uddin Header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0D14,35:C5A059,70:7928CA,100:38BDF8&height=220&section=header&text=Tamiz%20Uddin&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20Engineer%20%E2%80%A2%20Systems%20Architect%20%40%20Star%20Connect&descSize=18&descAlignY=58&animation=twinkling" width="100%" alt="Tamiz Uddin Header" />
 
 <!-- Dynamic Typing Headline -->
 <a href="https://tamiz.pro">
@@ -13,6 +13,11 @@
 </a>
 
 <br/>
+
+<!-- Animated terminal intro (assets/terminal.svg, pure SVG/SMIL, no external service) -->
+<img src="assets/terminal.svg" width="88%" alt="Terminal intro: whoami, focus, current projects, status" />
+
+<br/><br/>
 
 <!-- Action & Credential Badges -->
 <p align="center">
@@ -27,6 +32,7 @@
 <!-- Quick Navigation -->
 <p align="center">
   <b><a href="#-about-me">About</a></b> &nbsp;•&nbsp;
+  <b><a href="#-spotlight-page-agent">Spotlight</a></b> &nbsp;•&nbsp;
   <b><a href="#-architecture-deep-dives--featured-work">Case Studies</a></b> &nbsp;•&nbsp;
   <b><a href="#%EF%B8%8F-engineering-stack">Tech Stack</a></b> &nbsp;•&nbsp;
   <b><a href="#-engineering-notes--articles">Articles</a></b> &nbsp;•&nbsp;
@@ -36,7 +42,7 @@
 
 </div>
 
----
+<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
 <!-- ==================== ABOUT ME ==================== -->
 ## 👨‍💻 About Me
@@ -70,7 +76,46 @@ I am a **Full-Stack Engineer** with 2+ years of experience shipping software acr
 - 🤖 **AI & Agentic Systems:** Integrating Gemini Pro, vector embeddings, and autonomous multi-agent pipelines into core product logic ([`code-model`](https://github.com/tamiz-uddin/code-model)).
 - 🌐 Explore live case studies and interactive tools at **[tamiz.pro](https://tamiz.pro)**.
 
----
+<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
+
+<!-- ==================== SPOTLIGHT ==================== -->
+## 🌟 Spotlight: Page Agent
+
+<div align="center">
+
+<a href="https://github.com/tamiz-uddin/fb-page-agent"><img src="assets/page-agent.svg" width="92%" alt="Page Agent message flow" /></a>
+
+</div>
+
+**[fb-page-agent](https://github.com/tamiz-uddin/fb-page-agent)** is a self-hosted AI assistant for Facebook Pages. It answers Messenger messages and Page comments in the owner's voice, hides spam, drafts posts and hands the hard conversations back to a human with a ready draft. Open source under MIT.
+
+<table>
+  <tr>
+    <td width="55%" valign="top">
+      <a href="https://github.com/tamiz-uddin/fb-page-agent"><img src="https://raw.githubusercontent.com/tamiz-uddin/fb-page-agent/main/docs/screenshots/overview.jpg" width="100%" alt="Page Agent dashboard" /></a>
+    </td>
+    <td width="45%" valign="top">
+      <ul>
+        <li><b>Three modes</b>: auto-reply, review first, dry run</li>
+        <li><b>Learns your voice</b> from the replies you send and rewrite</li>
+        <li><b>Per-person memory</b> with dated facts and follow-ups</li>
+        <li><b>Self-check critic</b> that revises or holds a reply before it sends</li>
+        <li><b>Studio &amp; Plans</b>: AI-drafted posts and goal-to-steps plans, approved by you</li>
+        <li><b>Pluggable LLMs</b>: Claude, Mistral or any OpenAI-compatible API</li>
+        <li>Telegram approvals, voice notes &amp; images, ~69-scenario eval suite</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+        <img src="https://img.shields.io/badge/React%2019-61DAFB?style=flat-square&logo=react&logoColor=black" />
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+        <img src="https://img.shields.io/badge/Meta%20Graph%20API-0866FF?style=flat-square&logo=meta&logoColor=white" />
+      </p>
+    </td>
+  </tr>
+</table>
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
 <!-- ==================== CASE STUDIES & FEATURED WORK ==================== -->
 ## 🏛️ Architecture Deep Dives & Featured Work
@@ -126,7 +171,12 @@ I am a **Full-Stack Engineer** with 2+ years of experience shipping software acr
   </tr>
 </table>
 
----
+<div align="center">
+  <a href="https://github.com/tamiz-uddin/fb-page-agent"><img src="https://github-readme-stats.vercel.app/api/pin/?username=tamiz-uddin&repo=fb-page-agent&theme=radical&hide_border=true&bg_color=0A0D14&title_color=C5A059&icon_color=38BDF8&text_color=9CA3AF" alt="fb-page-agent" /></a>
+  <a href="https://github.com/tamiz-uddin/code-model"><img src="https://github-readme-stats.vercel.app/api/pin/?username=tamiz-uddin&repo=code-model&theme=radical&hide_border=true&bg_color=0A0D14&title_color=C5A059&icon_color=38BDF8&text_color=9CA3AF" alt="code-model" /></a>
+</div>
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
 <!-- ==================== ENGINEERING STACK ==================== -->
 ## 🛠️ Engineering Stack
@@ -163,7 +213,7 @@ I am a **Full-Stack Engineer** with 2+ years of experience shipping software acr
 
 </details>
 
----
+<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
 <!-- ==================== ENGINEERING NOTES & ARTICLES ==================== -->
 ## 📝 Engineering Notes & Insights
@@ -177,7 +227,7 @@ I am a **Full-Stack Engineer** with 2+ years of experience shipping software acr
 - 📖 **[From Monolithic LLMs to Autonomous Rust Agents (uv, RAGFlow, zeroclaw)](https://tamiz.pro/insights/monolithic-llms-to-autonomous-rust-agents-uv-ragflow-zeroclaw)**
   *Architecting high-throughput AI infrastructure with Rust agents, high-efficiency dependency managers, and retrieval pipelines.*
 
----
+<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
 <!-- ==================== GITHUB METRICS ==================== -->
 ## 📊 Activity & Metrics
@@ -206,9 +256,24 @@ I am a **Full-Stack Engineer** with 2+ years of experience shipping software acr
 <p><b>⚡ Contribution Heatmap</b></p>
 <img width="98%" src="https://ghchart.rshah.org/C5A059/tamiz-uddin" alt="Contribution Graph" />
 
+<br/><br/>
+
+<p><b>📈 Activity Graph</b></p>
+<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=tamiz-uddin&bg_color=0A0D14&color=C5A059&line=7928CA&point=38BDF8&area=true&area_color=7928CA&hide_border=true" alt="Activity Graph" />
+
+<br/><br/>
+
+<p><b>🐍 Contribution Snake</b></p>
+<!-- Generated daily by .github/workflows/snake.yml into the "output" branch -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tamiz-uddin/tamiz-uddin/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tamiz-uddin/tamiz-uddin/output/snake-light.svg" />
+  <img width="98%" alt="Contribution snake" src="https://raw.githubusercontent.com/tamiz-uddin/tamiz-uddin/output/snake-dark.svg" />
+</picture>
+
 </div>
 
----
+<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
 <!-- ==================== LET'S CONNECT ==================== -->
 ## 🤝 Let's Connect & Build Something Meaningful
