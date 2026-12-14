@@ -198,93 +198,37 @@ Worked across the stack on the company's platform, in private repositories:
 <!-- ==================== BUILD SHELF ==================== -->
 ## 🧰 The Build Shelf
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/tamiz-uddin/layoffos"><img src="https://raw.githubusercontent.com/tamiz-uddin/layoffos/HEAD/docs/images/banner.jpg" width="100%" alt="Layoff OS" /></a>
-      <h3>🐧 <a href="https://github.com/tamiz-uddin/layoffos">Layoff OS</a></h3>
-      <p><b>An Arch Linux distribution.</b> KDE Plasma 6 on Wayland with a single "Golden Gate" dark theme, a translucent Liquid Glass look, an animated wallpaper and boot splash, a graphical installer, and updates through pacman.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Arch_Linux-1793D1?style=flat-square&logo=archlinux&logoColor=white" />
-        <img src="https://img.shields.io/badge/KDE_Plasma_6-1D99F3?style=flat-square&logo=kde&logoColor=white" />
-        <img src="https://img.shields.io/badge/Wayland-FFBC00?style=flat-square&logo=wayland&logoColor=black" />
-        <a href="https://tamiz-uddin.github.io/layoffos/"><img src="https://img.shields.io/badge/Website-visit-C5A059?style=flat-square" /></a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/tamiz-uddin/pc-optimizer"><img src="https://raw.githubusercontent.com/tamiz-uddin/pc-optimizer/HEAD/docs/screenshots/dashboard.png" width="100%" alt="PC Optimizer 4" /></a>
-      <h3>⚡ <a href="https://github.com/tamiz-uddin/pc-optimizer">PC Optimizer 4</a></h3>
-      <p><b>A Windows 10/11 monitor, cleaner and tuner</b> with a built-in AI agent. Native WinUI 3 on .NET 10, zero telemetry, no permanent admin rights, and none of the risky registry or RAM "cleaning". Ships as an MSI installer.</p>
-      <p>
-        <img src="https://img.shields.io/badge/.NET_10-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
-        <img src="https://img.shields.io/badge/WinUI_3-0078D4?style=flat-square&logo=windows11&logoColor=white" />
-        <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white" />
-        <a href="https://github.com/tamiz-uddin/pc-optimizer/releases/latest"><img src="https://img.shields.io/github/v/release/tamiz-uddin/pc-optimizer?style=flat-square&label=download&color=2563EB" /></a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🛰️ <a href="https://github.com/tamiz-uddin/relay">Relay</a></h3>
-      <p><b>A local-first API client.</b> HTTP/2, GraphQL, WebSocket, SSE, gRPC and MQTT in one workspace. Collections are plain <code>.request.yaml</code> files you can keep in git, with optional team sync to a self-hosted cloud. Installers for Linux, Windows and macOS, plus a one-line install script.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" />
-        <img src="https://img.shields.io/badge/Tauri_v2-24C8DB?style=flat-square&logo=tauri&logoColor=white" />
-        <a href="https://relay.tamiz.pro"><img src="https://img.shields.io/badge/relay.tamiz.pro-visit-7928CA?style=flat-square" /></a>
-        <a href="https://github.com/tamiz-uddin/relay/releases/latest"><img src="https://img.shields.io/github/v/release/tamiz-uddin/relay?style=flat-square&label=download&color=7928CA" /></a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🧭 <a href="https://github.com/tamiz-uddin/fast-browser-mcp">fast-browser-mcp</a></h3>
-      <p><b>Lets an AI drive your real, logged-in Chrome.</b> An MCP server plus a Manifest V3 extension. It waits for network and DOM activity to settle instead of using fixed sleeps, sends only page diffs to save tokens, and can record self-healing macros. It also pauses for you to handle OTP, 2FA and payment steps yourself.</p>
-      <p>
-        <img src="https://img.shields.io/badge/MCP-000000?style=flat-square&logo=anthropic&logoColor=white" />
-        <img src="https://img.shields.io/badge/Chrome_MV3-4285F4?style=flat-square&logo=googlechrome&logoColor=white" />
-        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>📸 <a href="https://github.com/tamiz-uddin/procam">ProCam</a></h3>
-      <p><b>An Android camera app.</b> A Liquid Glass interface over the live preview, portrait bokeh with an aperture slider, Smart HDR and denoise modes, automatic lens switching, a pro manual deck with a live histogram, and EXIF watermark frames. A single APK adapts to each phone's hardware.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" />
-        <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" />
-        <img src="https://img.shields.io/badge/CameraX-3DDC84?style=flat-square&logo=android&logoColor=white" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎬 <a href="https://github.com/tamiz-uddin/glass-video-editor">Glass Video Editor</a></h3>
-      <p><b>An Android video editor.</b> A Flutter interface with a native Kotlin export engine built on Media3 Transformer: multi-clip trim and join, text overlays, and H.264 export with live progress. The timeline maths is unit-tested.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
-        <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" />
-        <img src="https://img.shields.io/badge/Media3-3DDC84?style=flat-square&logo=android&logoColor=white" />
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>⬇️ <a href="https://github.com/tamiz-uddin/youtube-video-downloder">VidLoader Studio</a></h3>
-      <p><b>A video and audio downloader</b>, delivered as a web app, an installable PWA and a browser extension. FFmpeg merges the streams, and a worker queue limits concurrent jobs. Security includes SSRF and DNS-rebinding guards, rate limiting and automatic cleanup of temporary files.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
-        <img src="https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white" />
-        <img src="https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎵 <a href="https://github.com/tamiz-uddin/audio-player-app">Aura Player</a></h3>
-      <p><b>A React Native audio player.</b> A glassmorphic UI with a mini-player, animated visualiser bars, a sleep timer and speed control. It streams Creative Commons music from Jamendo and also plays local files, and it remembers your favourites and queue.</p>
-      <p>
-        <img src="https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black" />
-        <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" />
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-      </p>
-    </td>
-  </tr>
-</table>
+<!-- Cards generated by .github/scripts/build_shelf.py (python build_shelf.py <covers-dir> assets/shelf) -->
+<p align="center">
+  <a href="https://github.com/tamiz-uddin/layoffos"><img src="assets/shelf/layoffos.svg" width="49%" alt="Layoff OS" /></a>
+  <a href="https://github.com/tamiz-uddin/pc-optimizer"><img src="assets/shelf/pcopt.svg" width="49%" alt="PC Optimizer 4" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/tamiz-uddin/relay"><img src="assets/shelf/relay.svg" width="49%" alt="Relay" /></a>
+  <a href="https://github.com/tamiz-uddin/fast-browser-mcp"><img src="assets/shelf/fastbrowser.svg" width="49%" alt="fast-browser-mcp" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/tamiz-uddin/procam"><img src="assets/shelf/procam.svg" width="49%" alt="ProCam" /></a>
+  <a href="https://github.com/tamiz-uddin/glass-video-editor"><img src="assets/shelf/glassvideo.svg" width="49%" alt="Glass Video Editor" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/tamiz-uddin/youtube-video-downloder"><img src="assets/shelf/vidloader.svg" width="49%" alt="VidLoader Studio" /></a>
+  <a href="https://github.com/tamiz-uddin/audio-player-app"><img src="assets/shelf/aura.svg" width="49%" alt="Aura Player" /></a>
+</p>
+
+<p align="center">
+  <sub>
+    ⬇️ <a href="https://sourceforge.net/projects/layoffos/files/">Layoff OS ISO</a> ·
+    <a href="https://tamiz-uddin.github.io/layoffos/">website</a> &nbsp;|&nbsp;
+    <a href="https://github.com/tamiz-uddin/pc-optimizer/releases/latest">PC Optimizer MSI</a> ·
+    <a href="https://tamiz-uddin.github.io/pc-optimizer/">website</a> &nbsp;|&nbsp;
+    <a href="https://github.com/tamiz-uddin/relay/releases/latest">Relay installers</a> ·
+    <a href="https://relay.tamiz.pro">relay.tamiz.pro</a>
+  </sub>
+</p>
 
 <details>
 <summary><b>➕ More on GitHub</b></summary>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="352" viewBox="0 0 440 352" role="img" aria-label="fast-browser-mcp: Lets an AI drive your real, logged-in Chrome: smart waits, page diffs, self-healing macros, 2FA pauses.">
+  <defs>
+    <clipPath id="card"><rect width="440" height="352" rx="16"/></clipPath>
+    <clipPath id="cover"><rect width="440" height="200"/></clipPath>
+    <linearGradient id="shade" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0A0D14" stop-opacity="0"/><stop offset="1" stop-color="#0A0D14" stop-opacity=".85"/></linearGradient>
+    <radialGradient id="halo" cx=".5" cy=".55" r=".6"><stop offset="0" stop-color="#38BDF8" stop-opacity=".28"/><stop offset="1" stop-color="#38BDF8" stop-opacity="0"/></radialGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#38BDF8"/><stop offset="1" stop-color="#7928CA"/></linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  </defs>
+  <g clip-path="url(#card)" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+    <rect width="440" height="352" fill="#0A0D14"/>
+    <g clip-path="url(#cover)">
+      <rect width="440" height="200" fill="#0C1019"/>
+      <rect width="440" height="200" fill="url(#halo)"/>
+      <g stroke="#ffffff" stroke-opacity=".04"><line x1="0" y1="0" x2="0" y2="200"/><line x1="22" y1="0" x2="22" y2="200"/><line x1="44" y1="0" x2="44" y2="200"/><line x1="66" y1="0" x2="66" y2="200"/><line x1="88" y1="0" x2="88" y2="200"/><line x1="110" y1="0" x2="110" y2="200"/><line x1="132" y1="0" x2="132" y2="200"/><line x1="154" y1="0" x2="154" y2="200"/><line x1="176" y1="0" x2="176" y2="200"/><line x1="198" y1="0" x2="198" y2="200"/><line x1="220" y1="0" x2="220" y2="200"/><line x1="242" y1="0" x2="242" y2="200"/><line x1="264" y1="0" x2="264" y2="200"/><line x1="286" y1="0" x2="286" y2="200"/><line x1="308" y1="0" x2="308" y2="200"/><line x1="330" y1="0" x2="330" y2="200"/><line x1="352" y1="0" x2="352" y2="200"/><line x1="374" y1="0" x2="374" y2="200"/><line x1="396" y1="0" x2="396" y2="200"/><line x1="418" y1="0" x2="418" y2="200"/><line x1="0" y1="0" x2="440" y2="0"/><line x1="0" y1="22" x2="440" y2="22"/><line x1="0" y1="44" x2="440" y2="44"/><line x1="0" y1="66" x2="440" y2="66"/><line x1="0" y1="88" x2="440" y2="88"/><line x1="0" y1="110" x2="440" y2="110"/><line x1="0" y1="132" x2="440" y2="132"/><line x1="0" y1="154" x2="440" y2="154"/><line x1="0" y1="176" x2="440" y2="176"/><line x1="0" y1="198" x2="440" y2="198"/></g>
+      
+      <rect x="70" y="30" width="300" height="150" rx="10" fill="#121722" stroke="#2A2E39"/>
+      <rect x="70" y="30" width="300" height="24" rx="10" fill="#1A1F2B"/>
+      <circle cx="84" cy="42" r="4" fill="#FF5F57"/><circle cx="97" cy="42" r="4" fill="#FEBC2E"/><circle cx="110" cy="42" r="4" fill="#28C840"/>
+      <rect x="124" y="36" width="200" height="12" rx="6" fill="#0C1019"/>
+      <rect x="90" y="70" width="140" height="10" rx="5" fill="#2A2E39"/>
+      <rect x="90" y="88" width="200" height="8" rx="4" fill="#1F2430"/>
+      <rect x="90" y="102" width="170" height="8" rx="4" fill="#1F2430"/>
+      <rect x="90" y="126" width="110" height="18" rx="9" fill="none" stroke="#2A2E39"/>
+      <rect x="250" y="122" width="96" height="26" rx="13" fill="#38BDF8">
+        <animate attributeName="opacity" values="1;1;.55;1;1" keyTimes="0;.55;.6;.66;1" dur="4s" repeatCount="indefinite"/>
+      </rect>
+      <text x="298" y="139" text-anchor="middle" font-size="12" font-weight="700" fill="#0A0D14">Continue</text>
+      <circle cx="298" cy="135" r="4" fill="none" stroke="#fff" stroke-width="2" opacity="0">
+        <animate attributeName="r" values="4;4;18;18" keyTimes="0;.58;.7;1" dur="4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0;.8;0" keyTimes="0;.57;.6;.72" dur="4s" repeatCount="indefinite"/>
+      </circle>
+      <path d="M0,0 L0,16 L4.5,12 L8,19 L10.5,18 L7,11 L13,11 Z" fill="#fff" stroke="#0A0D14" stroke-width="1">
+        <animateTransform attributeName="transform" type="translate" values="150,160; 150,160; 296,133; 296,133; 150,160" keyTimes="0;.15;.55;.85;1" dur="4s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;.4 0 .2 1;0 0 1 1;.4 0 .2 1"/>
+      </path>
+      <text x="380" y="190" text-anchor="end" font-size="10" fill="#6B7280" font-family="JetBrains Mono, Consolas, monospace">browser_act ▸ click_text</text>
+      <rect width="440" height="200" fill="url(#shade)"/>
+    </g>
+    <rect x="-160" y="0" width="120" height="200" fill="url(#sheen)" transform="skewX(-20)">
+      <animate attributeName="x" values="-160;-160;600" keyTimes="0;.7;1" dur="7s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="16" y="16" width="90" height="24" rx="12" fill="#0A0D14" fill-opacity=".75" stroke="#38BDF8" stroke-opacity=".6"/>
+    <text x="61" y="32" text-anchor="middle" font-size="11.5" font-weight="600" fill="#F3F4F6">AI tooling</text>
+    <text x="22" y="234" font-size="20" font-weight="800" fill="#F3F4F6">fast-browser-mcp</text>
+    <text x="418" y="233" text-anchor="end" font-size="11" fill="#38BDF8">Open source</text>
+    <text x="22" y="256" font-size="12.5" fill="#9CA3AF">Lets an AI drive your real, logged-in Chrome: smart</text>
+    <text x="22" y="274" font-size="12.5" fill="#9CA3AF">waits, page diffs, self-healing macros, 2FA pauses.</text>
+    <rect x="22" y="290" width="43" height="24" rx="12" fill="#121722" stroke="#38BDF8" stroke-opacity=".45"/><text x="43" y="306" text-anchor="middle" font-size="12" fill="#E5E7EB">MCP</text><rect x="73" y="290" width="91" height="24" rx="12" fill="#121722" stroke="#38BDF8" stroke-opacity=".45"/><text x="118" y="306" text-anchor="middle" font-size="12" fill="#E5E7EB">Chrome MV3</text><rect x="172" y="290" width="70" height="24" rx="12" fill="#121722" stroke="#38BDF8" stroke-opacity=".45"/><text x="207" y="306" text-anchor="middle" font-size="12" fill="#E5E7EB">Node.js</text>
+    <text x="418" y="336" text-anchor="end" font-size="11.5" fill="#6B7280">View on GitHub →</text>
+    <rect x="22" y="330" width="40" height="3" rx="1.5" fill="#38BDF8"/>
+  </g>
+  <rect x=".75" y=".75" width="438.5" height="350.5" rx="15.5" fill="none" stroke="url(#edge)" stroke-opacity=".45" stroke-width="1.5">
+    <animate attributeName="stroke-opacity" values=".25;.7;.25" dur="5s" repeatCount="indefinite"/>
+  </rect>
+</svg>
