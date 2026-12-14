@@ -14,8 +14,8 @@
 
 <br/>
 
-<!-- Animated terminal intro (assets/terminal.svg, pure SVG/SMIL, no external service) -->
-<img src="assets/terminal.svg" width="88%" alt="Terminal intro: whoami, focus, current projects, status" />
+<!-- Hero card: availability + scrolling skill chips (assets/hero.svg, pure SVG/SMIL) -->
+<img src="assets/hero.svg" width="92%" alt="Available for full-time and freelance work; skills marquee" />
 
 <br/><br/>
 
