@@ -106,6 +106,8 @@ def fmt(d):
 
 
 def span(a, b):
+    if a is None or b is None:
+        return "No streak yet"
     a, b = as_date(a), as_date(b)
     return f"{a.day} {a:%b} – {b.day} {b:%b %Y}" if a.year == b.year else f"{fmt(a)} – {fmt(b)}"
 
