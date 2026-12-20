@@ -9,6 +9,9 @@ import base64
 import os
 import sys
 
+if len(sys.argv) != 3:
+    raise SystemExit("Usage: python build_shelf.py <cover-images-dir> <output-dir>")
+
 src, out = sys.argv[1], sys.argv[2]
 W, H, CH = 440, 352, 200
 FONT = "Inter, Segoe UI, Helvetica, Arial, sans-serif"
@@ -55,7 +58,16 @@ def esc(t):
 
 
 def cover_image(slug, accent):
-    with open(os.path.join(src, f"{slug}-cover.jpg"), "rb") as f:
+    cover_path = os.path.join(src, f"{slug}-cover.jpg")
+    if not os.path.isfile(cover_path):
+        print(f"warning: {cover_path} not found; using generated cover")
+        return base_cover(accent, f'''
+      <rect x="62" y="48" width="316" height="104" rx="52" fill="#121722" stroke="{accent}" stroke-width="2"/>
+      <circle cx="220" cy="100" r="38" fill="{accent}" fill-opacity=".18" stroke="{accent}" stroke-width="2"/>
+      <path d="M205,100 L216,111 L237,88" fill="none" stroke="{accent}" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="220" y="184" text-anchor="middle" font-size="18" font-weight="700" fill="#F3F4F6">PROJECT PREVIEW</text>
+    ''')
+    with open(cover_path, "rb") as f:
         data = base64.b64encode(f.read()).decode()
     # slow "Ken Burns" zoom
     return f'''<g clip-path="url(#cover)">

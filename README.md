@@ -36,8 +36,10 @@
   <b><a href="#-shipping-log">Shipping Log</a></b> &nbsp;•&nbsp;
   <b><a href="#-spotlight-page-agent">Spotlight</a></b> &nbsp;•&nbsp;
   <b><a href="#-the-build-shelf">Projects</a></b> &nbsp;•&nbsp;
+  <b><a href="#-selected-case-studies">Case Studies</a></b> &nbsp;•&nbsp;
   <b><a href="#-client-work">Client Work</a></b> &nbsp;•&nbsp;
   <b><a href="#%EF%B8%8F-engineering-stack">Stack</a></b> &nbsp;•&nbsp;
+  <b><a href="#-open-source--public-impact">Impact</a></b> &nbsp;•&nbsp;
   <b><a href="#-activity--metrics">Metrics</a></b> &nbsp;•&nbsp;
   <b><a href="#-lets-build-something">Contact</a></b>
 </p>
@@ -246,6 +248,46 @@ Worked across the stack on the company's platform, in private repositories:
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
+<!-- ==================== SELECTED CASE STUDIES ==================== -->
+## 🧪 Selected Case Studies
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🤖 Page Agent: voice-preserving Facebook automation</h3>
+      <p><b>Challenge</b><br/>Answer Messenger conversations and Page comments without losing the owner's voice or sending unsafe replies.</p>
+      <p><b>Build</b><br/>FastAPI backend, React 19 dashboard, PostgreSQL, Meta Graph API, Telegram approvals, per-person memory, and a self-check critic.</p>
+      <p><b>Result</b><br/>A MIT-licensed, self-hosted product with auto-reply, review-first, and dry-run modes plus a 69-scenario evaluation suite.</p>
+      <p><a href="https://github.com/tamiz-uddin/fb-page-agent">Source</a> · <a href="https://github.com/tamiz-uddin/fb-page-agent#readme">Documentation</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔌 Relay: local-first API workspace</h3>
+      <p><b>Challenge</b><br/>Put HTTP, GraphQL, WebSocket, SSE, gRPC, and MQTT workflows in one fast desktop client while keeping collections developer-owned.</p>
+      <p><b>Build</b><br/>Rust core, Tauri v2, YAML-backed collections, and native installers for Linux, Windows, and macOS.</p>
+      <p><b>Result</b><br/>A public desktop release with protocol coverage, git-friendly storage, and a live product website.</p>
+      <p><a href="https://relay.tamiz.pro">Live site</a> · <a href="https://github.com/tamiz-uddin/relay">Source</a> · <a href="https://github.com/tamiz-uddin/relay/releases/latest">Installers</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🐧 Layoff OS: complete Linux distribution</h3>
+      <p><b>Challenge</b><br/>Package a modern, coherent desktop experience instead of shipping a collection of individual tools.</p>
+      <p><b>Build</b><br/>Arch Linux base, KDE Plasma 6, Wayland, graphical installer, custom theming, and package-update workflow.</p>
+      <p><b>Result</b><br/>A public ISO and installer website with reproducible build assets and an Arch-based Golden Gate Liquid Glass desktop.</p>
+      <p><a href="https://sourceforge.net/projects/layoffos/files/">Download ISO</a> · <a href="https://tamiz-uddin.github.io/layoffos/">Website</a> · <a href="https://github.com/tamiz-uddin/layoffos">Source</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🪟 PC Optimizer: native Windows utility</h3>
+      <p><b>Challenge</b><br/>Monitor, clean, and tune Windows systems without permanent admin escalation or telemetry-heavy behavior.</p>
+      <p><b>Build</b><br/>.NET 10, WinUI 3, C#, system monitoring, optimisation workflows, and an AI-assisted interface.</p>
+      <p><b>Result</b><br/>A public MSI product for Windows 10/11 with a dedicated release and support website.</p>
+      <p><a href="https://github.com/tamiz-uddin/pc-optimizer/releases/latest">Download MSI</a> · <a href="https://tamiz-uddin.github.io/pc-optimizer/">Website</a> · <a href="https://github.com/tamiz-uddin/pc-optimizer">Source</a></p>
+    </td>
+  </tr>
+</table>
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
+
 <!-- ==================== CLIENT WORK ==================== -->
 ## 🏛️ Client Work
 
@@ -337,12 +379,52 @@ Worked across the stack on the company's platform, in private repositories:
 
 *Curated technical writings from [tamiz.pro/insights](https://tamiz.pro/insights):*
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Topics-AI_Agents-7928CA?style=flat-square&logo=openai&logoColor=white" alt="AI agents" />
+  <img src="https://img.shields.io/badge/Topics-Multi--agent_Systems-38BDF8?style=flat-square&logo=dependabot&logoColor=white" alt="Multi-agent systems" />
+  <img src="https://img.shields.io/badge/Topics-Rust_%26_Tauri-24C8DB?style=flat-square&logo=rust&logoColor=white" alt="Rust and Tauri" />
+  <img src="https://img.shields.io/badge/Topics-Production_Architecture-C5A059?style=flat-square&logo=githubactions&logoColor=white" alt="Production architecture" />
+</p>
+
 - 📖 **["My Agent Refused 96 Times": Building Self-Editing Agents with Hard Failure Modes](https://tamiz.pro/insights/self-editing-ai-agents-hard-failure-modes)**
   *Stop rewarding hallucinations. How to construct deterministic self-correction loops and robust refusal protocols in autonomous LLM agents.*
 - 📖 **[From Prototype to Production: Hard-Won Lessons Building Multi-Agent Systems That Actually Ship](https://tamiz.pro/insights/multi-agent-systems-production-hard-won-lessons)**
   *Testing, state management, observability, and failure recovery when scaling distributed AI multi-agent workflows.*
 - 📖 **[From Monolithic LLMs to Autonomous Rust Agents (uv, RAGFlow, zeroclaw)](https://tamiz.pro/insights/monolithic-llms-to-autonomous-rust-agents-uv-ragflow-zeroclaw)**
   *Architecting high-throughput AI infrastructure with Rust agents, high-efficiency dependency managers, and retrieval pipelines.*
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
+
+<!-- ==================== OPEN SOURCE & PUBLIC IMPACT ==================== -->
+## 🌍 Open Source & Public Impact
+
+<div align="center">
+
+| Area | Verified public evidence |
+| :---: | :--- |
+| 🚢 **Shipping** | Five public releases across three weeks: APIX, Relay, PC Optimizer, Layoff OS, and Page Agent |
+| 🧩 **Delivery** | 459 commits across 7 private services and applications |
+| 🛠️ **Open source** | Public source for AI assistants, desktop tools, mobile apps, web apps, and developer tooling |
+| 🏛️ **Client systems** | GIS property tax, CRM/ERP, portfolio/AI, publishing, catering, finance, and private production platforms |
+| 📚 **Knowledge sharing** | Engineering articles covering autonomous agents, production multi-agent systems, and Rust-based AI infrastructure |
+
+</div>
+
+<details>
+<summary><b>🤝 Client & community feedback</b></summary>
+<br/>
+
+Client references and project-specific feedback are available for appropriate hiring or freelance conversations. Public endorsements and written testimonials should be added only after written permission and attribution.
+
+</details>
+
+<details>
+<summary><b>📈 Recognition, scale & downloads</b></summary>
+<br/>
+
+Verified public metrics are maintained in the activity card below. Project-specific download counts, user totals, awards, speaking appearances, certifications, and performance benchmarks can be added here once the underlying evidence is available.
+
+</details>
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
@@ -366,6 +448,12 @@ Worked across the stack on the company's platform, in private repositories:
 <p align="center">
   <b>Open to full-time roles, freelance projects and engineering collaborations.</b><br/>
   <sub>Web platforms · AI agents & automation · desktop and mobile apps</sub>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Status-Available_for_select_work-22C55E?style=for-the-badge&logo=github&logoColor=white" alt="Available for select work" />
+  <img src="https://img.shields.io/badge/Location-Bangladesh_(UTC%2B6)-C5A059?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Bangladesh UTC+6" />
+  <img src="https://img.shields.io/badge/Work-Remote_friendly-38BDF8?style=for-the-badge&logo=linux&logoColor=white" alt="Remote friendly" />
 </p>
 
 <p align="center">
